@@ -25,11 +25,11 @@ It uses Retrieval-Augmented Generation (RAG) by combining vector search with Ope
 ---
 
 ## 📂 Project Structure
-ai-hr-assistant/
-│── data/
-│── notebooks/
-│── requirements.txt
-│── README.md
+ai-hr-assistant/ <br>
+│── data/ <br>
+│── notebooks/ <br>
+│── requirements.txt <br>
+│── README.md <br>
 
 ---
 
@@ -37,7 +37,7 @@ ai-hr-assistant/
 
 1. Clone the repository
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/manavdevs/ai-hr-assistant.git
 cd ai-hr-assistant
 ```
 2. Install dependencies
