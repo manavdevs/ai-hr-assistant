@@ -1,0 +1,11 @@
+openai==0.28
+langchain
+chromadb
+pypdf
+tiktoken
+gradio
+python-dotenv
+langchain-community 
+langchain-core
+langchain-classic
+langchain-chroma
